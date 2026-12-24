@@ -4,7 +4,7 @@
 
 **Turn a mini PC into a TV box for streaming, game streaming and emulation.**
 
-[Website](https://tv.haloman.meme) &nbsp;·&nbsp; [Download the builder](https://github.com/Haloman363/linux-tv-releases/releases/latest/download/Lumen-Builder-x86_64.AppImage) &nbsp;·&nbsp; [Latest release](https://github.com/Haloman363/linux-tv-releases/releases/latest)
+[Website](https://tv.haloman.meme) &nbsp;·&nbsp; [Download the builder](https://github.com/Haloman363/lumen-releases/releases/latest/download/Lumen-Builder-x86_64.AppImage) &nbsp;·&nbsp; [Latest release](https://github.com/Haloman363/lumen-releases/releases/latest)
 
 <img src="menu.png" alt="The Lumen home screen: rows of apps with the selected one shown large" width="800">
 
@@ -24,8 +24,8 @@ settings, then **Build ISO**. The first build downloads about 1.3 GB.
 | File in a release | What it is |
 | --- | --- |
 | `Lumen-Builder-x86_64.AppImage` | The builder app |
-| `linux-tv-launcher` | The home screen |
-| `linux-tv-agent` | Setup and update service |
+| `lumen-launcher` | The home screen |
+| `lumen-agent` | Setup and update service |
 | `manifest.toml` | Version and SHA-256 of each program |
 | `manifest.sig` | Ed25519 signature of the manifest |
 
